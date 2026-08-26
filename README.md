@@ -7,45 +7,34 @@
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Oil & Gas Land Management**. These systems help upstream operators and land teams manage leases, tracts, mineral and surface rights, ownership/division of interest, obligations, expirations, GIS mapping, and related land administration workflows.
 
-**Examples** include Quorum LandSuite / My Quorum Land, P2 Land / iLandMan, LandVantage, Peloton LandView, Pandell LandWorks, Talus, LandGate, EnergyNet, LandBoss, and LandPro (the category leaders).
+**Examples** include Quorum LandSuite / My Quorum Land, P2 Land / iLandMan, LandVantage, Peloton LandView, Pandell LandWorks, LandBoss, Visual LandPro 2000, LandGate, EnergyNet, Latapult, WellDatabase, and W Energy Software (the category leaders).
 
 **Open-source emphasis**: Purpose-built open-source oil & gas land management systems are rare. Relevant building blocks exist in open GIS/land-recordation tools (e.g. STDM), PostGIS-based spatial schemas, and general land-rights frameworks. This section lists the most useful open projects and approaches while acknowledging the domain’s commercial concentration.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
 ## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
+- [SaaS / Hosted Platforms](#saas--hosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-## SaaS/Hosted Platforms
-- **[Quorum LandSuite / My Quorum Land](https://www.quorumsoftware.com/)**  
-  Enterprise oil & gas land management platform covering lease acquisition, tract and contract management, obligations, royalties, GIS, and integration with broader upstream operations.
+## SaaS / Hosted Platforms
 
-- **[P2 Land / iLandMan](https://www.p2energysolutions.com/)**  
-  Widely used land management solution for E&P companies, supporting tract- and formation-based workflows across the land lifecycle (now part of the broader P2 Energy platform).
-
-- **[LandVantage](https://www.landvantage.com/)**  
-  Cloud land management system aimed at operators seeking robust out-of-the-box lease, ownership, and obligation tracking.
-
-- **[Peloton LandView](https://www.peloton.com/)**  
-  Land management capabilities within Peloton’s upstream software suite, often used alongside well and production systems.
-
-- **[Pandell LandWorks](https://www.pandell.com/)**  
-  Cloud-based land asset management with strong GIS integration (Esri), agreement tracking, and payables workflows for energy companies.
-
-- **[Talus](https://www.talus.com/)**  
-  Specialized land and mineral management tools serving oil & gas and related resource sectors.
-
-- **[LandGate](https://www.landgate.com/)**  
-  Platform focused on land and energy data, valuation, and transaction support for mineral and surface rights.
-
-- **[EnergyNet](https://www.energynet.com/)**  
-  Marketplace and related tools for oil & gas asset transactions, including land and mineral packages.
-
-- **[LandBoss / LandPro and related mid-market tools](https://www.landpro.com/)**  
-  Land inventory, lease, and history management solutions popular with smaller operators and land service companies.
+| Platform | Description / Core Focus | Pricing (Starting Tier) | Free Tier Limits / Trial |
+| :--- | :--- | :--- | :--- |
+| **[Quorum LandSuite / myQuorum](https://www.quorumsoftware.com/)** | Enterprise upstream land management platform covering lease acquisition, tract and contract management, division orders, obligations, royalties, GIS, and ERP integration. | Starts at ~$25,000/year (enterprise annual contract based on asset scale and user count) | No free tier; 0-day free trial (live vendor demonstration and pilot environment available upon sales request) |
+| **[P2 Land / iLandMan (IFS)](https://www.p2energysolutions.com/)** | Widely used upstream land management software supporting tract- and formation-based workflows, GIS integration, lease obligation scheduling, and title tracking. | Starts at ~$20,000/year (enterprise licensing based on modules and seat count) | No free tier; 0-day free trial (requires direct scheduling of guided vendor demonstration) |
+| **[LandVantage (PakEnergy)](https://www.pakenergy.com/)** | Cloud land management system designed for operators seeking automated lease tracking, ownership, obligation alerts, GIS mapping, and owner relations. | Starts at ~$250/user/month (annual commitments starting at ~$3,000/year) | No free tier; 0-day free trial (guided 1-on-1 walkthrough and customized sandbox demo upon request) |
+| **[Peloton LandView](https://www.peloton.com/)** | Comprehensive land asset management within Peloton’s upstream suite, handling agreements, mineral/surface rights, and integration with WellView/ProdView. | Starts at ~$10,000/year (enterprise base package depending on user licenses and modules) | No free tier; 0-day free trial (demonstration and enterprise pilot evaluation upon sales inquiry) |
+| **[Pandell LandWorks](https://www.pandell.com/)** | Cloud-based land asset management with deep Esri GIS integration, agreement tracking, payment workflows, and financial system integrations. | Starts at ~$150/user/month (flexible month-to-month licensing; bundled multi-product discounts available) | No free tier; 0-day free trial (complimentary personalized web demonstration with product specialist) |
+| **[LandBoss](https://www.landboss.com/)** | Web-based land and lease management software handling lease acquisition, tract inventory, payment scheduling, contact tracking, and GIS mapping. | Starts at $120/month (Basic plan; $300/month for up to 10 concurrent users; annual commit discounts available) | No free tier; 0-day free trial (provides free 1-on-1 online guided demo) |
+| **[Visual LandPro 2000](https://www.landpro.com/)** | Land inventory, tract-based lease data, chain-of-title, regulatory compliance, and reporting software popular with independent operators and landmen. | Starts at $100/month (single-seat base subscription) | No free tier; 0-day free trial (vendor-led live demo upon request) |
+| **[LandGate (LandApp)](https://www.landgate.com/)** | Data and intelligence platform for land, mineral rights, solar/wind leases, and energy valuation, with parcel data and an open marketplace. | $0/month (Free Plan); LandApp Pro starts at $6/month; Enterprise data packages start at $500/month | Free Forever Plan includes 2 property reports/month, basic parcel search, and unlimited marketplace listings |
+| **[EnergyNet](https://www.energynet.com/)** | Online oil and gas asset marketplace for buying and selling mineral rights, leaseholds, working interests, and producing properties. | Transaction-based commission (~10% seller commission upon successful closing; non-producing parcels <$25k may incur nominal listing fees) | Free Forever Plan for buyers/investors: $0 registration, unlimited viewing of active auctions, and free parcel due diligence data |
+| **[Latapult](https://www.latapult.com/)** | Cloud GIS mapping platform tailored for land professionals, featuring nationwide parcel boundaries, ownership data, infrastructure layers, and pipeline maps. | Starts at $149/month (Regions Metro plan; up to $999/month for nationwide coverage) | 7-day free trial with full access to GIS datasets, mapping layers, and export tools (no credit card required) |
+| **[WellDatabase](https://welldatabase.com/)** | Upstream energy intelligence platform providing well records, permits, production histories, analytics, and spatial lease context. | $0/month (Lite plan); Essential plan starts at $250/month; Plus at $500/month; Pro at $1,000/month | Free Forever Lite tier (unlimited public well data searches and interactive maps); 3-day full-feature free trial on paid plans (card required) |
+| **[W Energy Software](https://www.wenergysoftware.com/)** | Upstream & midstream SaaS ERP featuring a dedicated Land Management module for tract ownership, DOI, agreements, GIS, and joint interest billing. | Starts at ~$20,000/year (enterprise subscription scaled by active tract volume and user seats) | No free tier; 0-day free trial (interactive enterprise sandbox demonstration available via sales) |
 
 ## Open-Source GitHub Projects
 - **[STDM – Social Tenure Domain Model](https://github.com/gltn/stdm)**  
